@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>User Dashboard - Latest Car Rental</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="logo-area">
+            <div class="logo-icon">🚗</div>
+            <div class="logo-text">
+                <span class="logo-main">LATEST CAR RENTAL</span>
+                <span class="logo-tagline">Drive Freedom</span>
+            </div>
+        </div>
+
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+            <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+            <a href="dashboard.html" class="active-link">Dashboard</a>
+        </nav>
+    </header>
+
+    <main class="dashboard-wrapper">
+        <h1>User Dashboard</h1>
+
+        <!-- User Frequency Stats -->
+        <section class="chart-section">
+            <h2>User Statistics</h2>
+
+            <h3>Gender Frequency</h3>
+            <div id="gender-chart"></div>
+
+            <h3>Age Group Frequency</h3>
+            <div id="age-chart"></div>
+        </section>
+
+        <!-- Invoice Tools -->
+        <section>
+            <h2>Invoices</h2>
+
+            <div class="search-area">
+                <input type="text" id="invoice-search" placeholder="Enter TRN to search..." />
+                <button class="btn" onclick="searchInvoices()">Search</button>
+                <button class="btn btn-secondary" onclick="showAllInvoices()">Show All</button>
+            </div>
+
+            <div id="invoice-results"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2025 Latest Car Rental. All rights reserved.</p>
+        <p>Contact: 876-859-6972 | 658-209-4138 • Pickup: Kingston, St. Ann & St. Mary</p>
+    </footer>
+
+    <script src="../script.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            ShowUserFrequency();
+            showAllInvoices();
+        });
+    </script>
+</body>
+</html>

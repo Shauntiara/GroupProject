@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Latest Car Rental - Checkout</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="logo-area">
+            <div class="logo-icon">🚗</div>
+            <div class="logo-text">
+                <span class="logo-main">LATEST CAR RENTAL</span>
+                <span class="logo-tagline">Drive Freedom</span>
+            </div>
+        </div>
+
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+            <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+            <a href="dashboard.html">Dashboard</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Order Summary</h1>
+
+        <!-- ORDER ITEMS TABLE -->
+        <table class="cart-table">
+            <thead>
+                <tr>
+                    <th>Product</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>SubTotal</th>
+                </tr>
+            </thead>
+            <tbody id="checkout-items"></tbody>
+        </table>
+
+        <div class="cart-summary">
+            <div class="summary-row"><span>Subtotal:</span> <span id="checkout-subtotal">0</span></div>
+            <div class="summary-row"><span>Discount:</span> <span id="checkout-discount">0</span></div>
+            <div class="summary-row"><span>Tax:</span> <span id="checkout-tax">0</span></div>
+            <div class="summary-row total"><span>Total:</span> <span id="checkout-total">0</span></div>
+        </div>
+
+        <h2>Shipping Information</h2>
+
+        <form id="checkoutForm">
+
+            <div id="checkout-error" class="form-error"></div>
+
+            <div class="form-row">
+                <label for="chk-name">Full Name</label>
+                <input class="input" id="chk-name" type="text" required>
+            </div>
+
+            <div class="form-row">
+                <label for="chk-phone">Phone</label>
+                <input class="input" id="chk-phone" type="text" required>
+            </div>
+
+            <div class="form-row">
+                <label for="chk-address">Address</label>
+                <input class="input" id="chk-address" type="text" required>
+            </div>
+
+	    <div class="form-row">
+    		<label for="chk-location">Pickup Location</label>
+    		<select class="input" id="chk-location" required>
+       			<option value="">Select a location</option>
+        		<option>Kingston</option>
+        		<option>St. Ann</option>
+        		<option>St. Mary</option>
+    		</select>
+	    </div>
+
+            <div class="form-row">
+                <label for="chk-amount">Amount Paid</label>
+                <input class="input" id="chk-amount" type="number" readonly>
+            </div>
+
+            <button type="submit" class="btn btn-confirm">Confirm Order</button>
+            <a href="cart.html" id="btn-cancel-checkout" class="btn btn-secondary">Cancel Cart</a>
+        </form>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2025 Latest Car Rental. All rights reserved.</p>
+        <p>Contact: 876-859-6972 | 658-209-4138 • Pickup: Kingston, St. Ann & St. Mary</p>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>

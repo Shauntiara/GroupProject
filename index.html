@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Latest Car Rental - Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Link to global stylesheet (note the .. because HTML is inside Codes/) -->
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <!-- HEADER & NAVBAR -->
+    <header class="site-header">
+        <div class="logo-area">
+            <div class="logo-icon">🚗</div>
+            <div class="logo-text">
+                <span class="logo-main">LATEST CAR RENTAL</span>
+                <span class="logo-tagline">Driven By Freedom</span>
+            </div>
+        </div>
+
+        <nav class="main-nav">
+            <a href="index.html" class="active-link">Home</a>
+            <a href="about.html">About</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+            <a href="cart.html" class="cart-link">
+                Cart (<span id="cart-count">0</span>)
+            </a>
+	    <a href="dashboard.html">Dashboard</a>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Drive Freedom with Latest Car Rental</h1>
+                <p>Affordable, reliable vehicles ready when you are.</p>
+                <a href="cart.html" class="btn btn-primary">Book Now</a>
+            </div>
+            <div class="hero-image">
+                <img src="../Assets/images/automotive (Flyer).png" alt="Car rental promotional banner">
+            </div>
+        </section>
+
+        <!-- PRODUCTS SECTION -->
+        <section class="products-section">
+            <h2>Available Vehicles</h2>
+
+            <div class="products-grid">
+              <!-- JS injects vehicles here -->  
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>&copy; 2025 Latest Car Rental. All rights reserved.</p>
+        <p>Contact: 876-859-6972 | 658-209-4138 • Pickup: Kingston, St. Ann &amp; St. Mary</p>
+    </footer>
+
+    <!-- Global JavaScript file -->
+    <script src="../script.js"></script>
+</body>
+</html>
+

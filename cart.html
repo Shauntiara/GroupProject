@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Latest Car Rental - Cart</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="logo-area">
+            <div class="logo-icon">🚗</div>
+            <div class="logo-text">
+                <span class="logo-main">LATEST CAR RENTAL</span>
+                <span class="logo-tagline">Drive Freedom</span>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+            <a href="cart.html" class="active-link">Cart (<span id="cart-count">0</span>)</a>
+            <a href="dashboard.html">Dashboard</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Your Shopping Cart</h1>
+
+        <table class="cart-table">
+            <thead>
+                <tr>
+                    <th>Product</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+            <tbody id="cart-body"></tbody>
+        </table>
+
+        <!-- Cart Summary -->
+        <div class="cart-summary">
+            <div class="summary-row">
+                <span>Subtotal:</span>
+                <span id="cart-subtotal">0</span>
+            </div>
+
+            <div class="summary-row">
+                <span>Discount:</span>
+                <span id="cart-discount">0</span>
+            </div>
+
+            <div class="summary-row">
+                <span>Tax:</span>
+                <span id="cart-tax">0</span> <!-- FIXED -->
+            </div>
+
+            <div class="summary-row total">
+                <span>Total:</span>
+                <span id="cart-total">0</span>
+            </div>
+        </div>
+
+        <div class="cart-buttons">
+            <button id="btn-clear-cart" class="btn btn-secondary">Clear All</button>
+            <button id="btn-checkout" class="btn btn-primary">Check Out</button>
+            <button id="btn-close-cart" class="btn btn-secondary">Close</button>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2025 Latest Car Rental. All rights reserved.</p>
+        <p>Contact: 876-859-6972 | 658-209-4138 • Pickup: Kingston, St. Ann & St. Mary</p>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>
